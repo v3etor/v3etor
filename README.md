@@ -7,13 +7,13 @@ React, Astro e Node.js.
 
 ## Tecnologias
 
-- TypeScript
-- React
-- Astro
-- Node.js
-- Tailwind CSS
-- Prisma
-- Docker
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height='24px' width='24px' /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" height='24px' width='24px' />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height='24px' width='24px' />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" height='24px' width='24px' />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height='24px' width='24px' />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" height='24px' width='24px' />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height='24px' width='24px' />
 
 ## Projetos
 
