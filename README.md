@@ -1,32 +1,60 @@
-# Olá, eu sou Victor
+# Victor Rodrigues
 
-Desenvolvedor Full Stack focado em aplicações web.
-
-Atualmente desenvolvendo projetos com TypeScript,
-React, Astro e Node.js.
+### Desenvolvedor Full Stack
 
 ## Tecnologias
 
+**Front-end**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height='24px' width='24px' /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" height='24px' width='24px' />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height='24px' width='24px' />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" height='24px' width='24px' />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height='24px' width='24px' />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" height='24px' width='24px' />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height='24px' width='24px' />
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![React](https://skillicons.dev/icons?i=react)
+![Astro](https://skillicons.dev/icons?i=astro)
+![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)
 
-## Projetos
+**Back-end**
 
-🚀 Envio2P
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
 
-Sistema de transferência P2P inspirado no WeTransfer.
+**Banco de Dados**
 
-🚀 Stock-It
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![MariaDB](https://skillicons.dev/icons?i=mysql)
+![Sequelize](https://skillicons.dev/icons?i=sequelize)
 
-Sistema de gerenciamento de estoque para pequenos negócios.
+**Ferramentas**
 
-## Atualmente
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Docker](https://skillicons.dev/icons?i=docker)
+![Linux](https://skillicons.dev/icons?i=linux)
 
-- Construindo portfólio
-- Disponível para freelas
-- Aprendendo arquitetura de software
+## Experiência Profissional
+
+**Técnico de Suporte — MHF Sistemas Ltda.**
+
+Atuação com suporte técnico e manutenção de sistemas, incluindo:
+
+* Suporte remoto a clientes
+* Manutenção e suporte de sistemas de controle de ponto
+* Manutenção de equipamentos de registro de ponto
+* Elaboração de relatórios técnicos
+* Atendimento e visitas técnicas
+
+**Experiência: 2 anos**
+
+## Formação e Cursos
+
+**Análise e Desenvolvimento de Sistemas**
+ETEC Centro Paula Souza — 2019
+
+**Ciência da Computação**
+UNIP — graduação interrompida
+
+## Contato
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/victor-rodriguessilva/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/v3etor)
